@@ -32,7 +32,7 @@ class AbdulJavaz {
   final String role       = 'Flutter Developer';
   final String location   = 'Bengaluru, India';
   final String experience = '2.5+ years';
-  final String currently  = 'Sole frontend owner of InfraPulse @ TAKSH CONSULTING';
+  final String currently  = 'Flutter Developer  @ TAKSH CONSULTING';
 
   final List<String> platforms    = ['Android', 'iOS', 'Flutter Web'];
   final List<String> architecture = ['Clean Architecture', 'SOLID', 'BLoC', 'Provider', 'GetX'];
